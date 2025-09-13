@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_description">Time Tortoise uses this accessibility service to block distracting apps during your focus sessions. The service monitors when you open apps and shows a blocking screen if the app is in your blocked list during an active schedule.</string>
+</resources> 

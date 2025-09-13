@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "943951053162",
+    "project_id": "time-tortoise",
+    "storage_bucket": "time-tortoise.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943951053162:android:efcf43d045cd4b7091a513",
+        "android_client_info": {
+          "package_name": "com.example.time_tortoise"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "943951053162-fbtd8k2fjd891nu20187sc5ilbs8s3jo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXwRLSdI45B4Kxi8vrsoM6qplcJ63wtnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "943951053162-fbtd8k2fjd891nu20187sc5ilbs8s3jo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

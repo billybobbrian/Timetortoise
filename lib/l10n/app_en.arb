@@ -1,0 +1,403 @@
+{
+  "@@locale": "en",
+  "appTitle": "Time Tortoise",
+  "@appTitle": {
+    "description": "The title of the app"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home screen title"
+  },
+  "goals": "Goals",
+  "@goals": {
+    "description": "Goals screen title"
+  },
+  "schedule": "Schedule",
+  "@schedule": {
+    "description": "Schedule screen title"
+  },
+  "stats": "Stats",
+  "@stats": {
+    "description": "Stats screen title"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "dailyScreenTime": "Daily Screen Time",
+  "@dailyScreenTime": {
+    "description": "Daily screen time goal title"
+  },
+  "createCustomGoal": "Create a Custom Goal",
+  "@createCustomGoal": {
+    "description": "Custom goal creation dialog title"
+  },
+  "goalName": "Goal Name",
+  "@goalName": {
+    "description": "Goal name input label"
+  },
+  "setTimeLimit": "Set Time Limit",
+  "@setTimeLimit": {
+    "description": "Time limit setting label"
+  },
+  "selectApps": "Select Apps",
+  "@selectApps": {
+    "description": "App selection label"
+  },
+  "suggestions": "Suggestions: Social Media, Gaming, Entertainment, Shopping, News & Reading, Dating",
+  "@suggestions": {
+    "description": "Goal name suggestions"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "addGoal": "Add Goal",
+  "@addGoal": {
+    "description": "Add goal button text"
+  },
+  "selected": "{count} selected",
+  "@selected": {
+    "description": "Number of selected apps",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+  "enableNotifications": "Enable Notifications",
+  "@enableNotifications": {
+    "description": "Enable notifications toggle"
+  },
+  "notificationsSubtitle": "Get reminders and motivational messages",
+  "@notificationsSubtitle": {
+    "description": "Notifications subtitle"
+  },
+  "appearance": "Appearance",
+  "@appearance": {
+    "description": "Appearance section title"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting"
+  },
+  "goalNotifications": "Goal Notifications",
+  "@goalNotifications": {
+    "description": "Goal notifications section title"
+  },
+  "approachingLimitNotification": "Approaching Limit Notification",
+  "@approachingLimitNotification": {
+    "description": "Approaching limit notification toggle"
+  },
+  "approachingLimitSubtitle": "Notify when you are about to hit a goal",
+  "@approachingLimitSubtitle": {
+    "description": "Approaching limit notification subtitle"
+  },
+  "threshold": "Threshold",
+  "@threshold": {
+    "description": "Threshold label"
+  },
+  "workMode": "Work Mode",
+  "@workMode": {
+    "description": "Work mode section title"
+  },
+  "enableWorkMode": "Enable Work Mode",
+  "@enableWorkMode": {
+    "description": "Enable work mode toggle"
+  },
+  "workModeSubtitle": "Automatically track work hours",
+  "@workModeSubtitle": {
+    "description": "Work mode subtitle"
+  },
+  "workHours": "Work Hours",
+  "@workHours": {
+    "description": "Work hours setting"
+  },
+  "account": "Account",
+  "@account": {
+    "description": "Account section title"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile setting"
+  },
+  "privacy": "Privacy",
+  "@privacy": {
+    "description": "Privacy setting"
+  },
+  "helpSupport": "Help & Support",
+  "@helpSupport": {
+    "description": "Help and support setting"
+  },
+  "about": "About",
+  "@about": {
+    "description": "About setting"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button"
+  },
+  "streak": "Streak: {days} days",
+  "@streak": {
+    "description": "Streak display",
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "dailyScreenTimeAverage": "Daily ScreenTime Average",
+  "@dailyScreenTimeAverage": {
+    "description": "Daily screen time average title"
+  },
+  "frequentlyUsedApps": "Frequently Used Apps",
+  "@frequentlyUsedApps": {
+    "description": "Frequently used apps title"
+  },
+  "weeklyOverview": "Weekly Overview",
+  "@weeklyOverview": {
+    "description": "Weekly overview title"
+  },
+  "milestones": "Milestones",
+  "@milestones": {
+    "description": "Milestones title"
+  },
+  "noMilestonesYet": "No milestones yet. Keep going!",
+  "@noMilestonesYet": {
+    "description": "No milestones message"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading text"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Error text"
+  },
+  "noDataAvailable": "No data available",
+  "@noDataAvailable": {
+    "description": "No data available message"
+  },
+  "upFromLastWeek": "Up {percent}% from last week",
+  "@upFromLastWeek": {
+    "description": "Up percentage from last week",
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "5.2"
+      }
+    }
+  },
+  "downFromLastWeek": "Down {percent}% from last week",
+  "@downFromLastWeek": {
+    "description": "Down percentage from last week",
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "3.1"
+      }
+    }
+  },
+  "instantFocus": "Instant Focus",
+  "@instantFocus": {
+    "description": "Instant focus feature title"
+  },
+  "instantFocusSubtitle": "Set a quick timer and block distracting apps.",
+  "@instantFocusSubtitle": {
+    "description": "Instant focus subtitle"
+  },
+  "activeSchedule": "Active Schedule",
+  "@activeSchedule": {
+    "description": "Active schedule title"
+  },
+  "noSchedulesYet": "No schedules yet.",
+  "@noSchedulesYet": {
+    "description": "No schedules message"
+  },
+  "timeRemaining": "Time Remaining",
+  "@timeRemaining": {
+    "description": "Time remaining label"
+  },
+  "errorLoadingUsage": "Error loading usage: ",
+  "@errorLoadingUsage": {
+    "description": "Error loading usage message"
+  },
+  "noUsageDataAvailable": "No usage data available.",
+  "@noUsageDataAvailable": {
+    "description": "No usage data available message"
+  },
+  "enableScreenTimeTracking": "Enable Screen Time Tracking",
+  "@enableScreenTimeTracking": {
+    "description": "Enable screen time tracking label"
+  },
+  "dailyScreenTimeAverage": "Daily ScreenTime Average",
+  "@dailyScreenTimeAverage": {
+    "description": "Daily screen time average title"
+  },
+  "frequentlyUsedApps": "Frequently Used Apps",
+  "@frequentlyUsedApps": {
+    "description": "Frequently used apps title"
+  },
+  "weeklyOverview": "Weekly Overview",
+  "@weeklyOverview": {
+    "description": "Weekly overview title"
+  },
+  "milestones": "Milestones",
+  "@milestones": {
+    "description": "Milestones title"
+  },
+  "noMilestonesYet": "No milestones yet. Keep going!",
+  "@noMilestonesYet": {
+    "description": "No milestones message"
+  },
+  "todaysUsage": "Today's Usage",
+  "@todaysUsage": {
+    "description": "Today's usage title"
+  },
+  "timeRemaining": "Time Remaining",
+  "@timeRemaining": {
+    "description": "Time remaining label"
+  },
+  "schedule": "Schedule",
+  "@schedule": {
+    "description": "Schedule screen title"
+  },
+  "noSchedulesYet": "No schedules yet.",
+  "@noSchedulesYet": {
+    "description": "No schedules message"
+  },
+  "goals": "Goals",
+  "@goals": {
+    "description": "Goals screen title"
+  },
+  "upFromLastWeek": "Up {percent}% from last week",
+  "@upFromLastWeek": {
+    "description": "Up percentage from last week",
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "3.1"
+      }
+    }
+  },
+  "downFromLastWeek": "Down {percent}% from last week",
+  "@downFromLastWeek": {
+    "description": "Down percentage from last week",
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "3.1"
+      }
+    }
+  },
+  "socialMedia": "Social Media",
+  "@socialMedia": {
+    "description": "Social media category"
+  },
+  "entertainment": "Entertainment",
+  "@entertainment": {
+    "description": "Entertainment category"
+  },
+  "productivity": "Productivity",
+  "@productivity": {
+    "description": "Productivity category"
+  },
+  "gaming": "Gaming",
+  "@gaming": {
+    "description": "Gaming category"
+  },
+  "other": "Other",
+  "@other": {
+    "description": "Other category"
+  },
+  "social": "Social",
+  "@social": {
+    "description": "Social category"
+  },
+  "games": "Games",
+  "@games": {
+    "description": "Games category"
+  },
+  "browsing": "Browsing",
+  "@browsing": {
+    "description": "Browsing category"
+  },
+  "communication": "Communication",
+  "@communication": {
+    "description": "Communication category"
+  },
+  "noActiveSchedule": "No active schedule",
+  "@noActiveSchedule": {
+    "description": "No active schedule message"
+  },
+  "manage": "Manage",
+  "@manage": {
+    "description": "Manage button text"
+  },
+  "viewSchedule": "View Schedule",
+  "@viewSchedule": {
+    "description": "View schedule button text"
+  },
+  "stopBlocking": "Stop Blocking",
+  "@stopBlocking": {
+    "description": "Stop blocking button text"
+  },
+  "focusModeActive": "Focus Mode Active",
+  "@focusModeActive": {
+    "description": "Focus mode active title"
+  },
+  "privacy": "Privacy",
+  "@privacy": {
+    "description": "Privacy settings title"
+  },
+  "yourPrivacyIsProtected": "Your Privacy is Protected",
+  "@yourPrivacyIsProtected": {
+    "description": "Privacy protection title"
+  },
+  "privacyDescription": "All your data stays on your device. Nothing is uploaded to the internet, cloud services, or shared with third parties.",
+  "@privacyDescription": {
+    "description": "Privacy description"
+  },
+  "whatWeStoreLocally": "What we store locally:",
+  "@whatWeStoreLocally": {
+    "description": "What we store locally section title"
+  },
+  "appUsageForScreenTime": "App usage for screen time calculations",
+  "@appUsageForScreenTime": {
+    "description": "App usage for screen time calculations"
+  },
+  "yourSchedulesAndGoals": "Your schedules and goals",
+  "@yourSchedulesAndGoals": {
+    "description": "Your schedules and goals"
+  },
+  "appPreferencesAndSettings": "App preferences and settings",
+  "@appPreferencesAndSettings": {
+    "description": "App preferences and settings"
+  },
+  "permissionsWeUse": "Permissions we use:",
+  "@permissionsWeUse": {
+    "description": "Permissions we use section title"
+  },
+  "accessibilityService": "Accessibility Service - to block apps during focus",
+  "@accessibilityService": {
+    "description": "Accessibility service permission"
+  },
+  "usageStats": "Usage Stats - to track your screen time",
+  "@usageStats": {
+    "description": "Usage stats permission"
+  },
+  "notifications": "Notifications - for session alerts (optional)",
+  "@notifications": {
+    "description": "Notifications permission"
+  },
+  "youHaveCompleteControl": "You have complete control - delete all data anytime or uninstall to remove everything permanently.",
+  "@youHaveCompleteControl": {
+    "description": "Complete control message"
+  }
+} 
